@@ -1,0 +1,2 @@
+setono_sylius_gift_options:
+    resource: "@SetonoSyliusGiftOptionsPlugin/Resources/config/routes.yaml"
